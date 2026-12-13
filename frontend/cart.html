@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="mn">
+  <head>
+    <title>Миний сагс | K&amp;H цэцгийн дэлгүүр</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="K&amp;H цэцгийн дэлгүүр" />
+    <meta name="description" content="K&amp;H цэцгийн дэлгүүрийн вэбсайт" />
+    <meta name="keywords" content="цэцэг, цэцгийн дэлгүүр, баглаа, бэлгийн багц" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" media="all" />
+    <link rel="stylesheet" href="style_cart.css" media="all" />
+    <script src="js/store.js"></script>
+    <script src="js/site.js"></script>
+  </head>
+
+  <body>
+    <div id="container">
+      <div id="header">
+        <h1>
+          <a href="index.html"
+            ><img class="logo-img" src="img/logo.jpg" alt="K&amp;H цэцгийн дэлгүүрийн лого"
+          /></a>
+        </h1>
+        <div class="header-tools">
+          <a id="userLink" href="login.html" title="Нэвтрэх">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21c0-4 3.6-7 8-7s8 3 8 7" />
+            </svg>
+            <span id="userName"></span>
+          </a>
+          <a
+            id="cartLink"
+            class="cart-link"
+            href="cart.html"
+            title="Миний сагс"
+          >
+            <svg viewBox="0 0 24 24">
+              <path d="M5 8h14l-1 12H6L5 8z" />
+              <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+            </svg>
+            <span id="cartCount">0</span>
+            <span id="cartTotal">0₮</span>
+          </a>
+        </div>
+      </div>
+
+      <div id="menu">
+        <button id="menuToggle" type="button">☰ Цэс</button>
+        <ul>
+          <li><a href="index.html">Нүүр хуудас</a></li>
+          <li><a href="shop.html">Цэс</a></li>
+          <li><a href="location.html">Байршил</a></li>
+          <li><a href="login.html">Нэвтрэх</a></li>
+        </ul>
+      </div>
+
+      <div id="content">
+        <div class="page">
+          <div id="cartView">
+            <h2>Миний сагс</h2>
+            <div class="panel" id="cartPanel"></div>
+            <div class="panel" id="checkoutPanel" hidden></div>
+          </div>
+
+          <div class="panel success-box" id="successView" hidden>
+            <div class="tick">✓</div>
+            <h2>Амжилттай бүртгэгдлээ</h2>
+            <p id="successText"></p>
+            <a class="btn" href="account.html">Миний захиалга</a>
+            <a class="btn btn-outline" href="shop.html">Дэлгүүр үзэх</a>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <p>© 2025 K&amp;H цэцгийн дэлгүүр. Бүх эрх хуулиар хамгаалагдсан.</p>
+        <a
+          href="https://www.facebook.com/profile.php?id=61574450576281"
+          target="_blank"
+          rel="noopener"
+          >Facebook хуудас</a
+        >
+      </footer>
+    </div>
+    <script src="js/cart.js"></script>
+  </body>
+</html>
