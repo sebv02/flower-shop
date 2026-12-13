@@ -1,0 +1,96 @@
+<!DOCTYPE HTML>
+<html lang="mn">
+    <head>
+        <title>Нэвтрэх | K&amp;H цэцгийн дэлгүүр</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="author" content="K&amp;H цэцгийн дэлгүүр">
+        <meta name="description" content="K&amp;H цэцгийн дэлгүүрийн вэбсайт">
+        <meta name="keywords" content="цэцэг, цэцгийн дэлгүүр, баглаа, бэлгийн багц">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css" media="all">
+        <link rel="stylesheet" href="style_login.css" media="all">
+        <script src="js/store.js"></script>
+        <script src="js/site.js"></script>
+    </head>
+
+    <body>
+        <div id="container">
+
+            <div id="header">
+                <h1><a href="index.html"><img class="logo-img" src="img/logo.jpg" alt="K&amp;H цэцгийн дэлгүүрийн лого"></a></h1>
+                <div class="header-tools">
+                    <a id="userLink" href="login.html" title="Нэвтрэх">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+                        <span id="userName"></span>
+                    </a>
+                    <a id="cartLink" class="cart-link" href="cart.html" title="Миний сагс">
+                        <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+                        <span id="cartCount">0</span>
+                        <span id="cartTotal">0₮</span>
+                    </a>
+                </div>
+            </div>
+
+            <div id="menu">
+                <button id="menuToggle" type="button">☰ Цэс</button>
+                <ul>
+                    <li><a href="index.html">Нүүр хуудас</a></li>
+                    <li><a href="shop.html">Цэс</a></li>
+                    <li><a href="location.html">Байршил</a></li>
+                    <li><a href="login.html">Нэвтрэх</a></li>
+                </ul>
+            </div>
+
+            <div id="content" class="auth">
+
+                <div class="tabs">
+                    <button type="button" class="tab active" data-tab="login">Нэвтрэх</button>
+                    <button type="button" class="tab" data-tab="register">Бүртгүүлэх</button>
+                </div>
+
+                <form id="loginForm">
+                    <h1>Нэвтрэх</h1>
+                    <p>Хэрэглэгчийн нэр, нууц үгээ оруулна уу</p>
+                    <div class="form-error" id="loginError" hidden></div>
+                    <label for="loginUser">Хэрэглэгчийн нэр:</label>
+                    <input type="text" id="loginUser" name="username" autocomplete="username" required>
+                    <label for="loginPass">Нууц үг:</label>
+                    <input type="password" id="loginPass" name="password" autocomplete="current-password" required>
+                    <button class="btn" type="submit">Нэвтрэх</button>
+                </form>
+
+                <form id="registerForm" hidden>
+                    <h1>Бүртгүүлэх цэс</h1>
+                    <p>Мэдээллээ оруулаад товчийг дар</p>
+                    <div class="form-error" id="registerError" hidden></div>
+                    <label for="username">Хэрэглэгчийн нэр:</label>
+                    <input type="text" id="username" name="username" autocomplete="username" required>
+                    <label for="pass">Нууц үг:</label>
+                    <input type="password" id="pass" name="password" autocomplete="new-password" required>
+
+                    <p style="margin-bottom:12px">Доорх өгөгдлөөс сонгоно уу?</p>
+                    <div class="options">
+                        <label class="option"><input type="radio" id="single" name="engiin" value="regular" checked> Энгийн хэрэглэгч</label>
+                        <label class="option"><input type="radio" id="taken" name="engiin" value="frequent"> Байнгын хэрэглэгч</label>
+                        <label class="option"><input type="checkbox" id="Rmail" name="Rname"> Та мэдэгдэл хүлээн авах уу?</label>
+                    </div>
+                    <button class="btn" type="submit">Бүртгүүлэх</button>
+                </form>
+
+                <div class="success-box" id="successBox" hidden>
+                    <div class="tick">✓</div>
+                    <h1>Амжилттай бүртгэгдлээ</h1>
+                    <p>Таныг дэлгүүр рүү шилжүүлж байна...</p>
+                </div>
+            </div>
+
+            <footer>
+                <p>© 2025 K&amp;H цэцгийн дэлгүүр. Бүх эрх хуулиар хамгаалагдсан.</p>
+                <a href="https://www.facebook.com/profile.php?id=61574450576281" target="_blank" rel="noopener">Facebook хуудас</a>
+            </footer>
+        </div>
+        <script src="js/login.js"></script>
+    </body>
+</html>
