@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="mn">
+  <head>
+    <title>Дэлгүүр | K&amp;H цэцгийн дэлгүүр</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="K&amp;H цэцгийн дэлгүүр" />
+    <meta name="description" content="K&amp;H цэцгийн дэлгүүрийн вэбсайт" />
+    <meta name="keywords" content="цэцэг, цэцгийн дэлгүүр, баглаа, бэлгийн багц" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" media="all" />
+    <link rel="stylesheet" href="style_menu.css" media="all" />
+    <script src="js/store.js"></script>
+    <script src="js/site.js"></script>
+  </head>
+
+  <body>
+    <div id="container">
+      <div id="header">
+        <h1>
+          <a href="index.html"
+            ><img class="logo-img" src="img/logo.jpg" alt="K&amp;H цэцгийн дэлгүүрийн лого"
+          /></a>
+        </h1>
+        <div class="header-tools">
+          <a id="userLink" href="login.html" title="Нэвтрэх">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21c0-4 3.6-7 8-7s8 3 8 7" />
+            </svg>
+            <span id="userName"></span>
+          </a>
+          <a
+            id="cartLink"
+            class="cart-link"
+            href="cart.html"
+            title="Миний сагс"
+          >
+            <svg viewBox="0 0 24 24">
+              <path d="M5 8h14l-1 12H6L5 8z" />
+              <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+            </svg>
+            <span id="cartCount">0</span>
+            <span id="cartTotal">0₮</span>
+          </a>
+        </div>
+      </div>
+
+      <div id="menu">
+        <button id="menuToggle" type="button">☰ Цэс</button>
+        <ul>
+          <li><a href="index.html">Нүүр хуудас</a></li>
+          <li><a href="shop.html">Цэс</a></li>
+          <li><a href="location.html">Байршил</a></li>
+          <li><a href="login.html">Нэвтрэх</a></li>
+        </ul>
+      </div>
+
+      <div id="content">
+        <div class="shop-page">
+          <h2>Манай Бүтээгдэхүүнүүд</h2>
+          <div class="color-bar" id="colorBar"></div>
+          <div class="shop-layout">
+            <aside class="filters">
+              <details id="filterBox" open>
+                <summary>Шүүлтүүр</summary>
+                <div class="filter-group">
+                  <h4>Хайх</h4>
+                  <input
+                    type="search"
+                    id="search"
+                    placeholder="Нэрээр хайх..."
+                  />
+                </div>
+                <div class="filter-group">
+                  <h4>Ангилал</h4>
+                  <div id="categoryFilter"></div>
+                </div>
+                <div class="filter-group">
+                  <h4>Үнэ</h4>
+                  <div class="range">
+                    <div class="range-track">
+                      <div class="range-fill" id="rangeFill"></div>
+                    </div>
+                    <input type="range" id="minRange" />
+                    <input type="range" id="maxRange" />
+                  </div>
+                  <div class="range-values">
+                    <span id="minLabel"></span><span id="maxLabel"></span>
+                  </div>
+                </div>
+                <button
+                  class="btn btn-outline btn-small"
+                  id="clearFilters"
+                  type="button"
+                >
+                  Цэвэрлэх
+                </button>
+              </details>
+            </aside>
+
+            <section>
+              <div class="toolbar">
+                <span class="muted" id="resultCount"></span>
+                <div class="toolbar-right">
+                  <div class="view-toggle" id="viewToggle">
+                    <button type="button" data-view-mode="grid" title="Тор">
+                      <svg viewBox="0 0 24 24">
+                        <path
+                          d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"
+                        />
+                      </svg>
+                    </button>
+                    <button type="button" data-view-mode="large" title="Том">
+                      <svg viewBox="0 0 24 24">
+                        <path d="M4 4h16v7H4zM4 13h16v7H4z" />
+                      </svg>
+                    </button>
+                    <button
+                      type="button"
+                      data-view-mode="list"
+                      title="Жагсаалт"
+                    >
+                      <svg viewBox="0 0 24 24">
+                        <path d="M4 6h16M4 12h16M4 18h16" />
+                      </svg>
+                    </button>
+                  </div>
+                  <select id="sort">
+                    <option value="color">Өнгөөр бүлэглэх</option>
+                    <option value="new">Шинэ нь эхэндээ</option>
+                    <option value="low">Үнэ: багаас их</option>
+                    <option value="high">Үнэ: ихээс бага</option>
+                  </select>
+                </div>
+              </div>
+              <div id="productList" class="view-grid"></div>
+            </section>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <p>© 2025 K&amp;H цэцгийн дэлгүүр. Бүх эрх хуулиар хамгаалагдсан.</p>
+        <a
+          href="https://www.facebook.com/profile.php?id=61574450576281"
+          target="_blank"
+          rel="noopener"
+          >Facebook хуудас</a
+        >
+      </footer>
+    </div>
+    <script src="js/shop.js"></script>
+  </body>
+</html>

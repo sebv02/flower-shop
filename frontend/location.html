@@ -1,0 +1,68 @@
+<!DOCTYPE HTML>
+<html lang="mn">
+    <head>
+        <title>Байршил | K&amp;H цэцгийн дэлгүүр</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="author" content="K&amp;H цэцгийн дэлгүүр">
+        <meta name="description" content="K&amp;H цэцгийн дэлгүүрийн вэбсайт">
+        <meta name="keywords" content="цэцэг, цэцгийн дэлгүүр, баглаа, бэлгийн багц">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css" media="all">
+        <link rel="stylesheet" href="style_location.css" media="all">
+        <script src="js/store.js"></script>
+        <script src="js/site.js"></script>
+    </head>
+
+    <body>
+        <div id="container">
+
+            <div id="header">
+                <h1><a href="index.html"><img class="logo-img" src="img/logo.jpg" alt="K&amp;H цэцгийн дэлгүүрийн лого"></a></h1>
+                <div class="header-tools">
+                    <a id="userLink" href="login.html" title="Нэвтрэх">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+                        <span id="userName"></span>
+                    </a>
+                    <a id="cartLink" class="cart-link" href="cart.html" title="Миний сагс">
+                        <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+                        <span id="cartCount">0</span>
+                        <span id="cartTotal">0₮</span>
+                    </a>
+                </div>
+            </div>
+
+            <div id="menu">
+                <button id="menuToggle" type="button">☰ Цэс</button>
+                <ul>
+                    <li><a href="index.html">Нүүр хуудас</a></li>
+                    <li><a href="shop.html">Цэс</a></li>
+                    <li><a href="location.html">Байршил</a></li>
+                    <li><a href="login.html">Нэвтрэх</a></li>
+                </ul>
+            </div>
+
+            <div id="content">
+
+                <div id="location">
+                    <div class="location-content">
+                        <div class="location-text">
+                            <h2>Манай байршил</h2>
+                            <p>Манай K&amp;H цэцгийн дэлгүүр нь 2022 оноос үйл ажиллагаагаа тасралтгүй явуулж байна. Бид анхны өдрөөс эхлэн гоё цэцэгс, цэцгийн үзэсгэлэн, гоёл чимэглэлээрээ танигдсан ба хэрэглэгчдийн итгэлийг хүлээж чадсан бөгөөд өдгөө олон төрлийн цэцэг, баглаа, гоёлын зүйлсийг санал болгож байна.</p>
+                            <p>Зураг дээр дарж байршлыг харна уу!</p>
+                        </div>
+                        <a class="map-link" href="https://maps.app.goo.gl/fBdmaKNqTr2o2q3s9" target="_blank" rel="noopener">
+                            <img src="img/location.jpg" alt="Манай байршил">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <footer>
+                <p>© 2025 K&amp;H цэцгийн дэлгүүр. Бүх эрх хуулиар хамгаалагдсан.</p>
+                <a href="https://www.facebook.com/profile.php?id=61574450576281" target="_blank" rel="noopener">Facebook хуудас</a>
+            </footer>
+        </div>
+    </body>
+</html>
